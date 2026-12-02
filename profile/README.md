@@ -18,6 +18,10 @@
 </p>
 
 <p align="center">
+  <a href="https://dev.to/yatmo-maps"><img src="https://img.shields.io/badge/DEV-Tutorials%20and%20articles-0A0A0A?logo=devdotto&logoColor=white" alt="Yatmo tutorials and articles on DEV"></a>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/Yatmo/.github/main/profile/img/map-and-summary.png" width="800" alt="Yatmo map with points of interest, travel times and the neighbourhood summary on a property page">
 </p>
 
