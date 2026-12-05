@@ -20,6 +20,7 @@
 <p align="center">
   <a href="https://dev.to/yatmo-maps"><img src="https://img.shields.io/badge/DEV-Tutorials%20and%20articles-0A0A0A?logo=devdotto&logoColor=white" alt="Yatmo tutorials and articles on DEV"></a>
   <a href="https://yatmo.hashnode.dev"><img src="https://img.shields.io/badge/Hashnode-Blog-2962FF?logo=hashnode&logoColor=white" alt="Yatmo blog on Hashnode"></a>
+  <a href="https://gitlab.com/yatmohq"><img src="https://img.shields.io/badge/GitLab-Mirrors-FC6D26?logo=gitlab&logoColor=white" alt="Yatmo repositories mirrored on GitLab"></a>
 </p>
 
 <p align="center">
