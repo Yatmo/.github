@@ -22,6 +22,7 @@
   <a href="https://yatmo.hashnode.dev"><img src="https://img.shields.io/badge/Hashnode-Blog-2962FF?logo=hashnode&logoColor=white" alt="Yatmo blog on Hashnode"></a>
   <a href="https://gitlab.com/yatmohq"><img src="https://img.shields.io/badge/GitLab-Mirrors-FC6D26?logo=gitlab&logoColor=white" alt="Yatmo repositories mirrored on GitLab"></a>
   <a href="https://codeberg.org/yatmo"><img src="https://img.shields.io/badge/Codeberg-Mirrors-2185D0?logo=codeberg&logoColor=white" alt="Yatmo repositories mirrored on Codeberg"></a>
+  <a href="https://huggingface.co/yatmo"><img src="https://img.shields.io/badge/Hugging%20Face-MCP%20quick%20start-FFD21E?logo=huggingface&logoColor=black" alt="Yatmo on Hugging Face: MCP quick start for AI agents"></a>
 </p>
 
 <p align="center">
