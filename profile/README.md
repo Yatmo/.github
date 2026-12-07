@@ -25,6 +25,7 @@
   <a href="https://huggingface.co/yatmo"><img src="https://img.shields.io/badge/Hugging%20Face-MCP%20quick%20start-FFD21E?logo=huggingface&logoColor=black" alt="Yatmo on Hugging Face: MCP quick start for AI agents"></a>
   <a href="https://speakerdeck.com/yatmo"><img src="https://img.shields.io/badge/Speaker%20Deck-Presentations-009287?logo=speakerdeck&logoColor=white" alt="Yatmo presentations on Speaker Deck"></a>
   <a href="https://peerlist.io/yatmo"><img src="https://img.shields.io/badge/Peerlist-Company%20profile-00AA45?logo=peerlist&logoColor=white" alt="Yatmo company profile on Peerlist"></a>
+  <a href="https://www.producthunt.com/@yatmo_maps"><img src="https://img.shields.io/badge/Product%20Hunt-Profile-DA552F?logo=producthunt&logoColor=white" alt="Yatmo on Product Hunt"></a>
 </p>
 
 <p align="center">
