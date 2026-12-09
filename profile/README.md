@@ -26,6 +26,7 @@
   <a href="https://speakerdeck.com/yatmo"><img src="https://img.shields.io/badge/Speaker%20Deck-Presentations-009287?logo=speakerdeck&logoColor=white" alt="Yatmo presentations on Speaker Deck"></a>
   <a href="https://peerlist.io/yatmo"><img src="https://img.shields.io/badge/Peerlist-Company%20profile-00AA45?logo=peerlist&logoColor=white" alt="Yatmo company profile on Peerlist"></a>
   <a href="https://www.producthunt.com/@yatmo_maps"><img src="https://img.shields.io/badge/Product%20Hunt-Profile-DA552F?logo=producthunt&logoColor=white" alt="Yatmo on Product Hunt"></a>
+  <a href="https://land-book.com/yatmo"><img src="https://img.shields.io/badge/Land--book-Design%20profile-0F766E" alt="Yatmo design profile on Land-book"></a>
 </p>
 
 <p align="center">
